@@ -1,0 +1,40 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+*.env
+
+# OS-specific junk
+.DS_Store
+
+# IDE settings
+.vscode/
+
+# Log or temp files
+*.log
+*.sqlite3
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model and ML output files
+*.keras
+*.h5
+*.pkl
+*.pt
+*.pth
+*.joblib
+
+# Face capture data folders (exclude contents but keep folders)
+siamese_net/data/*
+!siamese_net/data/.gitkeep
+transfer_learning/data/*
+!transfer_learning/data/.gitkeep
+
+# Local tab browser mappings
+browser_actions/tab_database.json

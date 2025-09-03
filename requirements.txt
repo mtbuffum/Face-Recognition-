@@ -1,0 +1,24 @@
+# Core
+numpy
+opencv-python
+Pillow
+tqdm
+
+# Deep learning
+tensorflow>=2.10
+keras
+keras-facenet
+
+# Audio feedback
+gTTS
+playsound
+
+# Data persistence
+scikit-learn
+
+# Optional
+matplotlib  # (optional, if you plan on plotting anything)
+📦 How to install
+bash
+Copy code
+pip install -r requirements.txt
